@@ -1,0 +1,88 @@
+﻿@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewBag.Title</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <style>
+        body {
+            background-color: #f1f3f5;
+        }
+
+        .admin-container {
+            max-width: 900px;
+            margin: 40px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgb(0 0 0 / 0.1);
+        }
+
+        .card {
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container admin-container">
+        <h2 class="mb-4">Admin Paneli</h2>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card text-white bg-primary p-3">
+                    <h5>Kullanıcılar</h5>
+                    <p class="display-6 mb-0">125</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card text-white bg-success p-3">
+                    <h5>Aktif Oturumlar</h5>
+                    <p class="display-6 mb-0">8</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card text-white bg-warning p-3">
+                    <h5>Bekleyen Talepler</h5>
+                    <p class="display-6 mb-0">3</p>
+                </div>
+            </div>
+        </div>
+
+        <hr class="my-4" />
+
+        <h5>Son İşlemler</h5>
+        <table class="table table-striped">
+            <thead>
+                <tr>
+                    <th>Tarih</th>
+                    <th>Kullanıcı</th>
+                    <th>İşlem</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>2025-09-01</td>
+                    <td>admin</td>
+                    <td>Kullanıcı oluşturuldu</td>
+                </tr>
+                <tr>
+                    <td>2025-08-31</td>
+                    <td>admin</td>
+                    <td>Şifre sıfırlama talebi</td>
+                </tr>
+                <tr>
+                    <td>2025-08-30</td>
+                    <td>johndoe</td>
+                    <td>Profil güncellendi</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
